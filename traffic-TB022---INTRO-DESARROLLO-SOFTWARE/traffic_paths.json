@@ -2,13 +2,7 @@
   {
     "path": "/iwallberg-fiuba/TB022---INTRO-DESARROLLO-SOFTWARE",
     "title": "Overview",
-    "count": 7,
-    "uniques": 4
-  },
-  {
-    "path": "/iwallberg-fiuba/TB022---INTRO-DESARROLLO-SOFTWARE/tree/main/TP",
-    "title": "/tree/main/TP",
-    "count": 3,
+    "count": 5,
     "uniques": 2
   },
   {
@@ -18,44 +12,14 @@
     "uniques": 2
   },
   {
-    "path": "/iwallberg-fiuba/TB022---INTRO-DESARROLLO-SOFTWARE/tree/main/TP/Clases Backend",
-    "title": "/tree/main/TP/Clases Backend",
-    "count": 2,
-    "uniques": 1
-  },
-  {
-    "path": "/iwallberg-fiuba/TB022---INTRO-DESARROLLO-SOFTWARE/tree/main/TP/Clases Backend/app",
-    "title": "/tree/main/TP/Clases Backend/app",
-    "count": 2,
-    "uniques": 1
-  },
-  {
-    "path": "/iwallberg-fiuba/TB022---INTRO-DESARROLLO-SOFTWARE/blob/main/TP/01 - Git y Github/01 - Configs.md",
-    "title": "/blob/main/TP/01 - Git y Github/01 - Configs.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/iwallberg-fiuba/TB022---INTRO-DESARROLLO-SOFTWARE/blob/main/TP/Clases Backend/app/README.md",
-    "title": "/blob/main/TP/Clases Backend/app/README.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/iwallberg-fiuba/TB022---INTRO-DESARROLLO-SOFTWARE/blob/main/TP/Clases Backend/app/api/tipos.js",
-    "title": "/blob/main/TP/Clases Backend/app/api/tipos.js",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/iwallberg-fiuba/TB022---INTRO-DESARROLLO-SOFTWARE/blob/main/TP/Clases Backend/docker-compose.yml",
-    "title": "/blob/main/TP/Clases Backend/docker-compose.yml",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/iwallberg-fiuba/TB022---INTRO-DESARROLLO-SOFTWARE/discussions",
     "title": "/discussions",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/iwallberg-fiuba/TB022---INTRO-DESARROLLO-SOFTWARE/issues",
+    "title": "/issues",
     "count": 1,
     "uniques": 1
   }
